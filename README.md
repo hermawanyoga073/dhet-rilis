@@ -2,7 +2,7 @@
 
 Aplikasi Android untuk memasang mod ke GTA V versi Android (1.61 dan 1.73).
 
-**[Download versi terbaru](https://github.com/hermawanyoga073/dhet-rilis/releases/latest/download/Dhet-Add-on-Installer.apk)**
+**[Download versi terbaru](https://github.com/hermawanyoga073/dhet-rilis/raw/main/Dhet-Add-on-Installer-1.0.apk)**
 
 | Gratis | Pro |
 | --- | --- |
