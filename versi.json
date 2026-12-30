@@ -1,6 +1,12 @@
 {
   "versi": "1.0",
-  "nomor": 21,
-  "catatan": [],
+  "nomor": 29,
+  "catatan": [
+    "Mobil dan motor GTA San Andreas bisa diubah jadi add-on",
+    "Lihat karakter dan kendaraan GTA SA dalam 3D sebelum dipasang",
+    "Performa kendaraan bisa diatur waktu memasang",
+    "Outfit asli karakter bisa dinyalakan atau dimatikan",
+    "Mod yang isinya beberapa warna bisa dipilih satu atau semuanya"
+  ],
   "apk": "https://github.com/hermawanyoga073/dhet-rilis/raw/main/Dhet-Add-on-Installer-1.0.apk"
 }
