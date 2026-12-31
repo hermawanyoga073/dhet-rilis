@@ -1,14 +1,11 @@
 {
-  "versi": "1.0 (build 32)",
-  "nomor": 32,
+  "versi": "1.0 (build 33)",
+  "nomor": 33,
   "harga": "Rp75.000",
   "catatan": [
-    "Tangan karakter yang keluar dari lengan baju sekarang diluruskan otomatis",
-    "Tampilan baru",
-    "Karakter GTA San Andreas bisa dipasang, jadi karakter baru atau pengganti",
-    "3D bisa diputar ke segala arah",
-    "Karakter lebih rapi: tidak crash, tidak putih, dan baju lebih jarang tembus",
-    "Versi gratis sekarang khusus kendaraan add-on, selain itu butuh Pro"
+    "Keamanan aplikasi diperketat",
+    "Nomor build ditampilkan di halaman Panduan",
+    "Tangan karakter yang keluar dari lengan baju diluruskan otomatis"
   ],
   "apk": "https://github.com/hermawanyoga073/dhet-rilis/raw/main/Dhet-Add-on-Installer-1.0.apk"
 }
