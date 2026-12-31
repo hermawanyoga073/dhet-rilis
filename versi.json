@@ -1,11 +1,12 @@
 {
-  "versi": "1.0 (build 33)",
-  "nomor": 33,
+  "versi": "1.0 (build 35)",
+  "nomor": 35,
   "harga": "Rp75.000",
   "catatan": [
-    "Keamanan aplikasi diperketat",
-    "Nomor build ditampilkan di halaman Panduan",
-    "Tangan karakter yang keluar dari lengan baju diluruskan otomatis"
+    "Lihat 3D sekarang juga untuk mobil dan motor add-on, FiveM, dan replace",
+    "Kaki karakter tidak bengkok lagi waktu outfit asli dimatikan",
+    "Tekstur mobil dan motor GTA SA tidak tertukar lagi, bagian rusaknya juga tidak ikut tampil",
+    "Ketentuan pemakaian ditampilkan sebelum membeli Pro"
   ],
   "apk": "https://github.com/hermawanyoga073/dhet-rilis/raw/main/Dhet-Add-on-Installer-1.0.apk"
 }
