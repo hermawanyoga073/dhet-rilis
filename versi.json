@@ -1,13 +1,13 @@
 {
-  "versi": "1.0",
-  "nomor": 29,
+  "versi": "1.0 (build 31)",
+  "nomor": 31,
   "harga": "Rp75.000",
   "catatan": [
-    "Mobil dan motor GTA San Andreas bisa diubah jadi add-on",
-    "Lihat karakter dan kendaraan GTA SA dalam 3D sebelum dipasang",
-    "Performa kendaraan bisa diatur waktu memasang",
-    "Outfit asli karakter bisa dinyalakan atau dimatikan",
-    "Mod yang isinya beberapa warna bisa dipilih satu atau semuanya"
+    "Tampilan baru",
+    "Karakter GTA San Andreas bisa dipasang, jadi karakter baru atau pengganti",
+    "3D bisa diputar ke segala arah",
+    "Karakter lebih rapi: tidak crash, tidak putih, dan baju lebih jarang tembus",
+    "Versi gratis sekarang khusus kendaraan add-on, selain itu butuh Pro"
   ],
   "apk": "https://github.com/hermawanyoga073/dhet-rilis/raw/main/Dhet-Add-on-Installer-1.0.apk"
 }

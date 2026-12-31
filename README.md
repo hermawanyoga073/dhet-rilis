@@ -6,9 +6,10 @@ Aplikasi Android untuk memasang mod ke GTA V versi Android (1.61 dan 1.73).
 
 | Gratis | Pro |
 | --- | --- |
-| Pasang mod add-on (dlc.rpf) | Ubah mod FiveM, replace, dan karakter jadi add-on |
-| Hapus mod | Ubah mobil dan motor GTA San Andreas jadi add-on |
-| Panduan lengkap | Ganti Michael, Franklin, Trevor, dan karakter lain |
+| Pasang kendaraan add-on (dlc.rpf) | Pasang karakter, peta, senjata, baju, dan mod lain |
+| Hapus mod | Ubah mod FiveM dan mod replace supaya jalan di Android |
+| Panduan lengkap | Ubah mobil, motor, dan karakter GTA San Andreas jadi mod GTA V |
+| | Ganti Michael, Franklin, Trevor, dan karakter lain |
 | | Lihat karakter dan kendaraan GTA SA dalam 3D sebelum dipasang |
 | | Matikan mod tanpa menghapusnya |
 | | Ganti suara mesin, atur performa, perbaiki part modif |
