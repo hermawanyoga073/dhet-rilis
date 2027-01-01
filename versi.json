@@ -1,12 +1,22 @@
 {
-  "versi": "1.0 (build 35)",
-  "nomor": 35,
+  "versi": "1.0 (build 37)",
+  "nomor": 37,
   "harga": "Rp75.000",
   "catatan": [
-    "Lihat 3D sekarang juga untuk mobil dan motor add-on, FiveM, dan replace",
-    "Kaki karakter tidak bengkok lagi waktu outfit asli dimatikan",
-    "Tekstur mobil dan motor GTA SA tidak tertukar lagi, bagian rusaknya juga tidak ikut tampil",
-    "Ketentuan pemakaian ditampilkan sebelum membeli Pro"
+    "Aplikasinya bisa berbahasa Inggris, pilihannya ada di Panduan",
+    "Mobil FiveM yang punya animasi atap atau spoiler sekarang bisa dispawn",
+    "Suara mesin bisa dipilih langsung waktu memasang kendaraan",
+    "Rambut karakter tidak berkedip lagi, dan muka yang hitam sudah diperbaiki",
+    "Mobil GTA SA: tekstur seukuran aslinya, setir ikut berputar, knalpot ganda, dan pilihan setir kanan",
+    "Daftar file urut abjad, dan folder bisa dicari"
+  ],
+  "catatan_en": [
+    "The app is now available in English, switch it in the Guide tab",
+    "FiveM cars with roof or spoiler animations can now be spawned",
+    "Pick the engine sound right when you install a vehicle",
+    "Character hair no longer flickers, and black faces are fixed",
+    "GTA SA cars: full-size textures, turning steering wheel, dual exhausts, and a right-hand drive option",
+    "Files are sorted alphabetically, and folders can be searched"
   ],
   "apk": "https://github.com/hermawanyoga073/dhet-rilis/raw/main/Dhet-Add-on-Installer-1.0.apk"
 }
